@@ -1,0 +1,3 @@
+name: Ayato Masunaga
+favorite_language: Java
+goai: GitHubでPRを作れるようになる
